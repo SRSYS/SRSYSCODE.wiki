@@ -1,13 +1,14 @@
 ## Bonjour！！！欢迎来到简易查分系统维基
- 
- 
- 
-   
 
 ### 当前开发环境：
 *   Python 2.7.13
 *   Django 1.11.1
 *   Sqllite 3(Python 自带)
+*   环境变量配置：  
+　　　C:\Python27;  
+　　　C:\Python27\Lib\site-packages\;  
+　　　C:\Python27\Scripts;  
+　　　C:\Python27\Lib\site-packages\Django-1.11.1-py2.7.egg\EGG-INFO\scripts;
 
 ### 启动服务：
 * 点击 RunServer.bat 可启动服务。目前设置的发布端口为 8000,可在 RunServer.bat 中进行更改
