@@ -1,11 +1,10 @@
-**Bonjour!**
-  欢迎来到简易查分系统维基
-  
+# Bonjour!
+#   欢迎来到简易查分系统维基
 
-**当前开发环境：**
-        Python 2.7.13
-        Django 1.11.1
-        Sqllite 3
+## 当前开发环境：
+*         Python 2.7.13
+*         Django 1.11.1
+*         Sqllite 3
 
 
 **启动服务：**
