@@ -7,7 +7,7 @@
 ### 当前开发环境：
 *   Python 2.7.13
 *   Django 1.11.1
-*   Sqllite 3
+*   Sqllite 3(Python 自带)
 
 ### 启动服务：
 * 点击 RunServer.bat 可启动服务。目前设置的发布端口为 8000,可在 RunServer.bat 中进行更改
@@ -25,4 +25,42 @@
 > 　　　　考生姓名：迪迦   
 
 > 　　　　准考证号：1111111111
-### Django工程文件关系说明
+### 仓库文件关系说明
+　　　＊仅说明重要文件
+```
+
+ SRSYSCODE
+    │  Readme.txt　　　　　　　　＃包含配置方法及文件说明
+    │  
+    ├─SRSYS　　　　　　　　　　 　＃Django工程文件夹
+    │  │  db.sqlite3
+    │  │  manage.py
+    │  │  RunServer.bat　　　　　＃启动服务
+    │  │  
+    │  ├─Database
+    │  │      Score_Graph.db　　＃数据库文件
+    │  │      
+    │  ├─SRSYS
+    │  │      index.py　　　　　＃首页请求处理
+    │  │      login.py　　　　　＃登陆请求处理（查询数据库及跳到结果页）
+    │  │      login.pyc
+    │  │      settings.py
+    │  │      settings.pyc
+    │  │      urls.py
+    │  │      urls.pyc
+    │  │      view.py
+    │  │      view.pyc
+    │  │      wsgi.py
+    │  │      wsgi.pyc
+    │  │      __init__.py
+    │  │      __init__.pyc
+    │  │      
+    │  └─templates　　　　　　　＃模板存放处
+    │      │  index.html　　　　＃首页模板
+    │      │  result.html　　　＃结果页模板
+    │      │  
+    │      └─_notes
+    │              result.html.mno
+    │              
+    └─网页页面开发模板　　　　　　＃与客户敲定的网页页面最后该长的样子
+```
