@@ -12,11 +12,16 @@
 
 ### 启动服务：
 * 点击 RunServer.bat 可启动服务。目前设置的发布端口为 8000,可在 RunServer.bat 中进行更改
-* 浏览器输入：http://127.0.0.1:8000/ 进行访问
-* 浏览器输入：http://127.0.0.1:8000/admin 可进行后台访问（后台测试用账号密码请问开发者索取）
+* 本机启动服务后，浏览器输入：http://127.0.0.1:8000/ 进行查分访问
+* 本机启动服务后，浏览器输入：http://127.0.0.1:8000/admin 可进行后台访问
+
+
+### 完成度（2017.8.16）：
+* 查分功能
+* 后台增删查改功能，简易的按分数排序以及后台用户管理
 
 ### 如何测试
-　　 目前数据库中已经有三条记录，可用于测试
+　　 目前数据库中已经有三条记录，可用于测试，如需进行后台测试，请向开发者拿后台测试用账号密码
 >#### 　　 记录一：
 > 　　　　考生姓名：钟晓斌   
 
@@ -33,21 +38,35 @@
 > 　　　　考生姓名：大疆   
 
 > 　　　　准考证号：9876543210
+　　
 ### 仓库文件关系说明
 　　　＊仅说明重要文件
 ```
-
- SRSYSCODE
+SRSYSCODE
     │  Readme.txt　　　　　　　　＃包含配置方法及文件说明
-    │  
-    ├─SRSYS　　　　　　　　　　 　＃Django工程文件夹
-    │  │  db.sqlite3
+    │
+    ├─SRSYS　　　　　　　　　　　　＃Django工程文件夹
     │  │  manage.py
     │  │  RunServer.bat　　　　　＃启动服务
-    │  │  
-    │  ├─Database
-    │  │      Score_Graph.db　　＃数据库文件
-    │  │      
+    │  │  Updatedata.bat　　　　　＃更新表结构
+    │  │
+    │  ├─Mysqldb　　　　　　　　　＃Mysql数据库APP
+    │  │  │  admin.py　　　　　　＃模型注册及后台页面设置
+    │  │  │  admin.pyc
+    │  │  │  apps.py
+    │  │  │  models.py　　　　　　＃模型定义
+    │  │  │  models.pyc
+    │  │  │  tests.py
+    │  │  │  views.py
+    │  │  │  __init__.py
+    │  │  │  __init__.pyc
+    │  │  │
+    │  │  └─migrations
+    │  │          0001_initial.py
+    │  │          0001_initial.pyc
+    │  │          __init__.py
+    │  │          __init__.pyc
+    │  │
     │  ├─SRSYS
     │  │      index.py　　　　　＃首页请求处理
     │  │      login.py　　　　　＃登陆请求处理（查询数据库及跳到结果页）
@@ -62,7 +81,7 @@
     │  │      wsgi.pyc
     │  │      __init__.py
     │  │      __init__.pyc
-    │  │      
+    │  │
     │  └─templates　　　　　　　＃模板存放处
     │      │  index.html　　　　＃首页模板
     │      │  result.html　　　＃结果页模板
@@ -71,4 +90,5 @@
     │              result.html.mno
     │              
     └─网页页面开发模板　　　　　　＃与客户敲定的网页页面最后该长的样子
+
 ```
