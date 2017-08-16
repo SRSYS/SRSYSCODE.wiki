@@ -14,8 +14,15 @@
 * 点击 RunServer.bat 可启动服务。目前设置的发布端口为 8000,可在 RunServer.bat 中进行更改
 * 本机启动服务后，浏览器输入：http://127.0.0.1:8000/ 进行查分访问
 * 本机启动服务后，浏览器输入：http://127.0.0.1:8000/admin 进行后台访问
+* 注意：配置服务端时，请将　\Python27\Lib\site-packages\Django-1.11.1-py2.7.egg\django\contrib\admin\sites.py 中　AdminSite　类中的　site_title　、　site_title　和　site_header　设置为：   
+ 
+　　　　site_title = ugettext_lazy(u'分数管理后台')  
 
+　　　　site_header = ugettext_lazy(u'蓝天模考分数管理系统')  
 
+　　　　index_title = ugettext_lazy(u'蓝天模考分数管理系统')　　
+
+　　　　否则后台管理页面显示会不正常
 ### 完成度（2017.8.16）：
 * 查分功能
 * 后台增删查改功能，简易的按分数排序以及后台用户管理
