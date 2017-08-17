@@ -4,12 +4,13 @@
 *   Python 2.7.13
 *   Django 1.11.1
 *   Mysqlclient 1.3.10 
+*   Pillow 2.7.0
 *   环境变量配置：  
 　　　C:\Python27;  
 　　　C:\Python27\Lib\site-packages\;  
 　　　C:\Python27\Scripts;  
 　　　C:\Python27\Lib\site-packages\Django-1.11.1-py2.7.egg\EGG-INFO\scripts;
-
+* 用了一个很老的第三方验证码生成库 DjangoVerifyCode，修改了一下使之适应现在的最新 Pillow 版本，请解压仓库中的DjangoVerifyCode - 改.zip ,在解压后的目录中用 python setup.py install 进行安装
 ### 启动服务：
 * 点击 RunServer.bat 可启动服务。目前设置的发布端口为 8000,可在 RunServer.bat 中进行更改
 * 本机启动服务后，浏览器输入：http://127.0.0.1:8000/ 进行查分访问
@@ -23,8 +24,10 @@
 　　　　index_title = ugettext_lazy(u'蓝天模考分数管理系统')　 　
 
 　　　　否则后台管理页面显示会不正常
-### 完成度（2017.8.16）：
+*
+### 完成度（2017.8.17）：
 * 查分功能
+* 验证码功能
 * 后台增删查改功能，简易的按分数排序以及后台用户管理
 
 ### 如何测试
@@ -96,6 +99,8 @@ SRSYSCODE
     │      └─_notes
     │              result.html.mno
     │              
-    └─网页页面开发模板　　　　　　＃与客户敲定的网页页面最后该长的样子
+    └─网页页面开发模板　　　　　　     ＃与客户敲定的网页页面最后该长的样子
+    │              
+    └─DjangoVerifyCode - 改.zip　　  ＃修改过的第三方验证码生成库    
 
 ```
