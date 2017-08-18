@@ -91,6 +91,8 @@ SRSYSCODE
     │  │      wsgi.pyc
     │  │      __init__.py
     │  │      __init__.pyc
+    │  │      Upload───────advert   #广告上传文件夹
+    │  │
     │  │
     │  └─templates　　　　　　　＃模板存放处
     │      │  index.html　　　　＃首页模板
