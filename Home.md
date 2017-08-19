@@ -14,7 +14,7 @@
 * 点击 RunServer.bat 可启动服务。目前设置的发布端口为 8000,可在 RunServer.bat 中进行更改
 * 本机启动服务后，浏览器输入：http://127.0.0.1:8000/ 进行查分访问
 * 本机启动服务后，浏览器输入：http://127.0.0.1:8000/admin 进行后台访问
-* 注意：配置服务端时，请将　\Python27\Lib\site-packages\Django-1.11.1-py2.7.egg\django\contrib\admin\sites.py 中　AdminSite　类中的　site_title　、　site_title　和　site_header　设置为：   
+* 注意：配置服务端时，请将　\Lib\site-packages\django\contrib\admin\sites.py 中　AdminSite　类中的　site_title　、　site_title　和　site_header　设置为：   
  
 　　　　site_title = ugettext_lazy(u'分数管理后台')   
 
@@ -48,7 +48,7 @@
 >#### 　　 记录三：
 > 　　　　考生姓名：大疆   
 
-> 　　　　准考证号：9876543210
+> 　　　　准考证号：9785482076
 　　
 ### 仓库文件关系说明
 　　　＊仅说明重要文件
@@ -104,6 +104,8 @@ SRSYSCODE
     │              
     └─网页页面开发模板　　　　　　     ＃与客户敲定的网页页面最后该长的样子
     │              
-    └─DjangoVerifyCode - 改.zip　　  ＃修改过的第三方验证码生成库    
+    └─DjangoVerifyCode改-Py2.zip　　  ＃修改过的第三方验证码生成库(Py2版本)
+    │              
+    └─DjangoVerifyCode改-Py3.zip　　  ＃修改过的第三方验证码生成库(Py3版本)  
 
 ```
