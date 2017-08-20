@@ -90,7 +90,7 @@ SRSYSCODE
     │  └─templates　　　　　　　＃模板存放处
     │      │  index.html　　　　＃首页模板
     │      │  result.html　　　＃结果页模板
-    │      │  admin            #自定义Django后台外观
+    │      │  admin            #自定义 Django 后台外观
     │      │  
     │      └─_notes
     │              result.html.mno
