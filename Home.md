@@ -53,6 +53,8 @@ SRSYSCODE
     │  │  RunServer.bat　　　　　＃启动服务
     │  │  Updatedata.bat　　　　　＃更新表结构
     │  │
+    │  ├─DjangoVerifyCode       ＃验证码模块
+    │  │
     │  ├─Mysqldb　　　　　　　　　＃Mysql数据库APP
     │  │  │  admin.py　　　　　　＃模型注册及后台页面设置
     │  │  │  admin.pyc
@@ -95,9 +97,7 @@ SRSYSCODE
     │      └─_notes
     │              result.html.mno
     │              
-    └─网页页面开发模板　　　　　　      ＃与客户敲定的网页页面最后该长的样子
-    │              
-    └─DjangoVerifyCode               #验证码模块
+    └─网页页面开发模板　　　　　　      ＃与客户敲定的网页页面最后该长的样子              
     │              
     └─DjangoVerifyCode改-Py2.zip　　 ＃修改过的第三方验证码生成库(Py2版本)
     │              
